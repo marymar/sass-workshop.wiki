@@ -1,13 +1,13 @@
-When working on Website projects, CSS grows quickly and becomes unmaintainable.
+When working on website projects, CSS grows quickly and becomes unmaintainable.
 The risk of unintentional changes and overwriting rules is present. Enhancing the CSS and refactoring becomes a hard job.
 
 Imagine Bootstrap CSS: It contains more than 6000 lines and for sure it is not written in CSS only.
 
 [Bootstrap CSS](https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.css)
 
-So, Preprocessors are used for organizing CSS in a better manner. It helps to keep CSS files modular and maintainable. Variables, functions and more features can be used to write CSS in a higher order and then preprocessor gets processed, code is transpiled into proper CSS.
+So, preprocessors are used for organising CSS in a better manner. It helps to keep CSS files modular and maintainable. Variables, functions and more features can be used to write CSS in a higher order and then preprocessor gets processed, code is transpiled into proper CSS.
 
-Sass is one of those preprocessors that can be used, others e.g. are Less and Stylus.
+Sass is one of those preprocessors that can be used, others for instance are Less and Stylus.
 Sass is explained more in detail here.
 
 # Sass (Syntactically Awesome Stylesheets)
@@ -49,6 +49,7 @@ Today both syntaxes can be used to write Sass, but the 'Sassy CSS' is more used.
 
 Sass can't be processed in browsers directly. It has to be compiled into CSS before it can be used in browsers.
 Some tools for compiling `.scss` into `.css` can be used therefore:
+
 - [SassMeister](https://www.sassmeister.com/)
 
   Online tool - just an easy way to get started
@@ -61,7 +62,6 @@ Some tools for compiling `.scss` into `.css` can be used therefore:
 
   That's what developer would use.
   Also described on the [Sass Homepage](http://sass-lang.com/install).
-
 
 
 # References / sources:
